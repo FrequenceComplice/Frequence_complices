@@ -80,8 +80,10 @@ Anti-spam : champ piège `botcheck`.
 - Cloudflare Registrar vend les domaines au prix coûtant mais **ne gère pas
   le .fr** : pour un .fr, passer par un registrar français (OVHcloud,
   Gandi…) puis pointer le domaine vers Cloudflare.
-- Une fois le domaine acheté : projet Pages → *Custom domains*, puis
-  renseigner `site` dans `astro.config.mjs` (liens canoniques).
+- Domaine actuel : `frequences-complices.fr`, acheté chez OVH au nom de
+  l'association ; ses serveurs DNS sont ceux de Cloudflare. Il est branché
+  sur le Worker dans *Settings → Domains & Routes*, et renseigné dans `site`
+  de `astro.config.mjs` (liens canoniques).
 
 ## Propriété
 
